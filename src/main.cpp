@@ -1,5 +1,5 @@
 #include <Arduino.h>
-#include <SPI.h>
+//#include <SPI.h>
 #include <RF24.h>
 #include <Servo.h>
 
@@ -135,8 +135,8 @@ void ResetData()
    
    data.throttle = 0;   // Define the initial value of each data input. 
    data.roll = MITTE;
-   data.pitch = MITTE;
-   data.yaw = MITTE+5;
+   data.pitch = MITTE-16;
+   data.yaw = MITTE+16;
    data.aux1 = 0;                                              
    data.aux2 = 0;
    resetcounter++;                                               

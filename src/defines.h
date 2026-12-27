@@ -31,7 +31,7 @@
 #define RADIOSTARTED    1
 #define RADIORUNNING    2
 
-#define MITTE 170
+#define MITTE 125
 
 // SMD
 #define S0  PD0       // PD0 // YAW
