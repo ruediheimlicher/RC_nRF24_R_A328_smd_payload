@@ -12,10 +12,10 @@
 #ifndef DEFINES_h
 #define DEFIàNES_h
 
-#define TEST    1
-#define R_SMD 0
-#define  R_DIL 1
-#define BOARD 1
+#define   TEST    1
+#define   R_SMD   0
+#define   R_DIL   1
+#define   BOARD   1
 
 #define LOOPLED_DDR   DDRD
 #define LOOPLED_PORT  PORTD
@@ -25,7 +25,7 @@
 #define BATT_PORT     PORTC
 #define BATT_PIN      PC3
 
-#define BLINKRATE 0x04FF
+#define BLINKRATE     0x04FF
 
 #define FIRSTTIMEDELAY  0x0FF
 #define RADIOSTARTED    1
@@ -34,10 +34,10 @@
 #define MITTE 170
 
 // SMD
-#define S0  PD0     // PD0 // YAW
-#define S1  PD1     // PD1 // PITCH
-#define S2  PD2     // PD2 // ROLL
-#define S3  PD3     // PD3 // THROTTLE
+#define S0  PD0       // PD0 // YAW
+#define S1  PD1       // PD1 // PITCH
+#define S2  PD2       // PD2 // ROLL
+#define S3  PD3       // PD3 // THROTTLE
 //#define IO0 PD4     // PD4 // AUX
 
 
